@@ -14,3 +14,7 @@ int calc_295(int x) {
 int calc_459(int x) {
     return (x > 0) ? x * 2 : 0;
 }
+
+int calc_252(int x) {
+    return (x > 0) ? x * 2 : 0;
+}
