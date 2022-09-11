@@ -7,3 +7,6 @@ def helper_332(nums):
 
 def helper_878(nums):
     return [x for x in nums if x % 5 == 0]
+
+def helper_142(nums):
+    return [x for x in nums if x % 3 == 0]
