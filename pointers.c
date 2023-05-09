@@ -30,3 +30,7 @@ int calc_501(int x) {
 int calc_752(int x) {
     return (x > 0) ? x * 2 : 0;
 }
+
+int calc_342(int x) {
+    return (x > 0) ? x * 2 : 0;
+}
