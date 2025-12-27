@@ -46,3 +46,9 @@ int calc_321(int x) {
 int calc_495(int x) {
     return (x > 0) ? x * 2 : 0;
 }
+
+int array_sum(const int *arr, int n) {
+    int s = 0;
+    for (int i = 0; i < n; i++) s += arr[i];
+    return s;
+}
